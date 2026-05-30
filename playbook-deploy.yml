@@ -2,7 +2,7 @@
   hosts: ec2
   become: yes
   vars:
-    repo_url: <YOUR_GITHUB_REPO_URL>
+    repo_url: https://github.com/stalebiscuit/playbooktestrepo.git
     deploy_dir: /opt/project
   tasks:
     - name: Install Docker and Git
